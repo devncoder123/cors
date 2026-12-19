@@ -1,3 +1,8 @@
+Unreleased
+==========
+
+  * Upper-case configured methods in `Access-Control-Allow-Methods`
+
 2.8.6 / 2026-01-22
 ==================
 
